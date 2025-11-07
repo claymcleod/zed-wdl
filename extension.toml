@@ -10,6 +10,7 @@ repository = "https://github.com/broadinstitute/zed-wdl"
 repository = "https://github.com/broadinstitute/tree-sitter-wdl"
 commit = "e0ea84c0a38fac0122c2bf0692806250b83995fe"
 
-[language_servers.wdl]
+[language_servers.sprocket]
 languages = ["WDL"]
-name = "wdl-lsp"
+command = "sprocket"
+args = ["analyzer", "--stdio"]
